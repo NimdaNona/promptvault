@@ -31,7 +31,7 @@
     "lucide-react": "^0.525.0",
     "markdown-to-txt": "^2.0.1",
     "nanoid": "^5.1.5",
-    "next": "15.4.1",
+    "next": "15.4.10",
     "openai": "^5.9.2",
     "p-limit": "^6.2.0",
     "pg": "^8.16.3",
